@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="5bdc4f80-a7e3-4f00-9f93-8dca6782d34d" name="更改" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/Note.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/dictionaries/project.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mainWindow.spec" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/scan.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/font/PingFang.ttf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/font/SF.Pro.Rounded.otf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/image/down.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/image/gear.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/image/gearshape.circle.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/image/square.and.pencil.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/image/stickies.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/mainWindow.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/notes_data.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/preferences.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/preferencesWindow.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/subWindow.py" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="EmbeddingIndexingInfo">
+    <option name="cachedIndexableFilesCount" value="71" />
+    <option name="fileBasedEmbeddingIndicesEnabled" value="true" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;HsuPhang&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/HsuPhang/Note.git&quot;,
+    &quot;accountId&quot;: &quot;f17f6316-34ab-446f-92fa-808d7ff2539a&quot;
+  }
+}</component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="ProblemsViewState">
+    <option name="autoscrollToSource" value="true" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 6
+}</component>
+  <component name="ProjectId" id="3BD4fcO8Z3pjoPN3Y5UXGmV4XPb" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Notification.DisplayName-DoNotAsk-TRAE.notification": "TRAE.notification",
+    "Notification.DoNotAsk-TRAE.notification": "true",
+    "Python.mainWindow.executor": "Run",
+    "Python.preferencesWindow.executor": "Run",
+    "Python.scan.executor": "Run",
+    "Python.subWindow.executor": "Run",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "git-widget-placeholder": "master",
+    "ignore.virus.scanning.warn.message": "true",
+    "last_opened_file_path": "E:/PythonProject/Note/src/image",
+    "settings.editor.selected.configurable": "ml.llm.LLMThirdPartyAiProvidersConfigurable"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="E:\PythonProject\Note\src\image" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-f2b7a9f6281b-6e1f45a539f7-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-253.29346.142" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="默认任务">
+      <changelist id="5bdc4f80-a7e3-4f00-9f93-8dca6782d34d" name="更改" comment="" />
+      <created>1774010413000</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1774010413000</updated>
+    </task>
+    <servers />
+  </component>
+</project>
